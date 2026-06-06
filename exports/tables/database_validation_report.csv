@@ -1,0 +1,9 @@
+Table Name,Status,Row Count,Data Quality Check
+film,FOUND,1000,PASSED
+customer,FOUND,599,PASSED
+rental,FOUND,16044,PASSED
+payment,FOUND,14596,PASSED
+store,FOUND,2,PASSED
+inventory,FOUND,4581,PASSED
+actor,FOUND,200,PASSED
+staff,FOUND,2,PASSED

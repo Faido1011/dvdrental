@@ -1,0 +1,20 @@
+@'
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Data and large binaries
+postgres/data/
+minio/data/
+*.tar
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath .\.gitignore -Encoding ascii
